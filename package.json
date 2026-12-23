@@ -1,0 +1,17 @@
+{
+  "name": "talora",
+  "version": "0.3.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Talora: open-world coastal city game in one HTML file (Three.js)",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "python3 tests/gameplay.py"
+  },
+  "dependencies": {
+    "@fontsource/assistant": "^5.3.1",
+    "@fontsource/karantina": "^5.3.1",
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}

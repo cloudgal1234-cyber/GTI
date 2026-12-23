@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>טלורה</title>
+<meta name="claude:search" content="Talora (טלורה): an original Hebrew 3D open-world browser game in Three.js set in a fictional tropical coastal city. The player drives cars, a motorbike and boats, plans heists, breaks into houses and safes, escapes police, buys businesses, races and plays beach basketball. Realistic day and night city look, keyboard and mouse controls.">
+<style>
+/*FONTS*/
+/*CSS*/
+</style>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="load">בונים את העיר…</div>
+<div id="nogl"><p>הדפדפן לא הצליח להפעיל תלת־ממד (WebGL).<br>נסה דפדפן עדכני, או הפעל האצת חומרה בהגדרות.</p></div>
+<div id="hud">
+  <div id="wallet"><b id="money"></b><span id="cashfx"></span><small><span id="clock"></span> <span id="inc"></span></small></div>
+  <div id="job"></div>
+  <div id="crime"><div id="heat"></div><div id="loot"></div></div>
+  <div id="bust"><b>תופסים אותך!</b><span><i></i></span></div>
+  <div id="hp"><span><u></u><i></i></span><b id="nuts"></b></div>
+  <div id="cross"></div>
+  <div id="noise"><b>רעש</b><span><i></i></span></div>
+  <canvas id="dial" width="320" height="360"></canvas>
+  <div id="toasts" role="status"></div>
+  <div id="goals"></div>
+  <div id="big"></div>
+  <div id="aim"></div>
+  <div id="meter"><i class="zone"></i><i class="pow"></i></div>
+  <div id="prompt"></div>
+  <div id="mapbox"><canvas id="mini"></canvas></div>
+  <button id="who"></button>
+  <div id="speed"><b id="kmh">0</b><small>קמ״ש</small><span id="vname"></span></div>
+  <div id="notif"></div>
+  <div id="ptip"><kbd>P</kbd> טלפון <em id="badge"></em></div>
+</div>
+<div id="phone"><div class="scr"><div class="ptop"><b id="phead"></b><button id="pclose">סגור</button></div><div id="pbody"></div><nav id="ptabs"><button data-t="feed">אדווה</button><button data-t="jobs">עבודות</button><button data-t="rides">רכבים</button><button data-t="set">הגדרות</button></nav></div></div>
+<div id="modal"><div id="mbody"></div></div>
+<div id="title">
+  <div class="tl"><h1>טלורה</h1><p>עיר חוף אחת, שני אנשים, וכספת אחת שמחכה להם.</p>
+  <div class="tb"><button id="cont" class="pri" hidden>המשך משחק</button><button id="new" class="pri">משחק חדש</button></div>
+  <div id="tkeys" class="keys"></div></div>
+</div>
+<div id="fade"></div>
+<script>/*THREE*/</script>
+<script>addEventListener('unhandledrejection',()=>{if(!window.TALORA_READY)document.querySelector('#nogl').style.display='grid'})</script>
+<script>
+/*GAME*/
+</script>
+</body>
+</html>
